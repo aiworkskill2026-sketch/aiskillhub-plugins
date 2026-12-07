@@ -2,7 +2,7 @@
 
 本插件由 AISkillhub 生成，MCP endpoint：`https://skillbuddy.zhaopintong.com/mcp`。
 
-- 插件版本：`0.4.0`
+- 插件版本：`0.4.1`
 - 更新记录：见 `CHANGELOG.md`
 - 文件校验：见 `CHECKSUMS.sha256`
 

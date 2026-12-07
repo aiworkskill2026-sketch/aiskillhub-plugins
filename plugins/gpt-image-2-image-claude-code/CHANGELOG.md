@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.1 — 2026-12-07
+
+兼容旧版 Claude Code：Claude manifest 移除顶层 metadata；保持版本、changelog 与包内校验和。
+
 ## 0.4.0 — 2026-12-02
 
 新增插件包版本、检查更新与回滚；包版本 0.4.0。

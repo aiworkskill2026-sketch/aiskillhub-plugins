@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.1
+
+- Remove the top-level `metadata` object from the Claude Code manifest for compatibility with Claude Code 2.1.126 (`Unrecognized key: "metadata"`).
+- OpenAI manifest keeps `extensions.com.aiskillhub`; both payloads keep `CHECKSUMS.sha256`.
+
 ## 0.4.0
 
 - Add the public GitHub marketplace layout for Claude Code and OpenAI/Codex.

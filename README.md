@@ -8,7 +8,7 @@ This repository is **not** the OpenAI Plugins Directory or Anthropic's official 
 
 | Plugin | Version | Targets | Capability |
 |---|---|---|---|
-| `gpt-image-2-image` | `0.4.0` | Claude Code / OpenAI Codex | GPT Image 2 文生图 |
+| `gpt-image-2-image` | `0.4.1` | Claude Code / OpenAI Codex | GPT Image 2 文生图 |
 
 The plugin is a thin MCP package. Actual execution stays on the AISkillhub gateway:
 
@@ -72,9 +72,9 @@ A real GPT Image 2 call consumes paid upstream capacity (about ¥0.20 per image 
 
 ## Versioning and checksums
 
-- Plugin version: `0.4.0`
-- Claude Code archive sha256: `1bcddf542a8a828104e1f45fde991af839a8ff9c1396ebc2babb35bc23791621`
-- OpenAI archive sha256: `ddc7840ab70884b6de0b2fe71420e413b5599a63c4975d29992b060a97796991`
+- Plugin version: `0.4.1`
+- Claude Code archive sha256: `ad412300f978d501de0c0850354211ebb8456abd6b4abad43be2e324160a0785`
+- OpenAI archive sha256: `b82b45d754abc0d156e66d3bbbe7ebde30fe2c933f2cd16247db817536a5060d`
 - Each plugin directory contains `CHECKSUMS.sha256` for its payload files. The OpenAI manifest references it; the Claude Code manifest omits the vendor metadata block for compatibility with Claude Code 2.1.126.
 
 Verify locally:
