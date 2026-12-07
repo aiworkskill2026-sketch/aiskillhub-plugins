@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aiskillhub": {
+      "type": "http",
+      "url": "https://skillbuddy.zhaopintong.com/mcp"
+    }
+  }
+}

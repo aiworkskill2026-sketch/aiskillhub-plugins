@@ -1,0 +1,15 @@
+{
+  "name": "gpt-image-2-image",
+  "version": "0.4.0",
+  "description": "使用 GPT Image 2 模型，根据提示词生成图片。",
+  "author": {
+    "name": "AISkillhub"
+  },
+  "homepage": "https://skillbuddy.zhaopintong.com",
+  "license": "proprietary",
+  "keywords": [
+    "aiskillhub",
+    "mcp",
+    "gpt-image-2-image"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "aiskillhub",
+  "description": "AISkillhub MCP 插件市场（公开 GitHub 分发）",
+  "owner": {
+    "name": "AISkillhub",
+    "url": "https://skillbuddy.zhaopintong.com"
+  },
+  "plugins": [
+    {
+      "name": "gpt-image-2-image",
+      "source": "./plugins/gpt-image-2-image-claude-code",
+      "description": "GPT Image 2 文生图（AISkillhub MCP）",
+      "category": "Productivity",
+      "tags": ["image", "mcp", "aiskillhub"]
+    }
+  ]
+}

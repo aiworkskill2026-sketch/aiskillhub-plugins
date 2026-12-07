@@ -1,0 +1,48 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "gpt-image-2-image",
+  "version": "0.4.0",
+  "description": "使用 GPT Image 2 模型，根据提示词生成图片。",
+  "author": {
+    "name": "AISkillhub"
+  },
+  "homepage": "https://skillbuddy.zhaopintong.com",
+  "license": "proprietary",
+  "keywords": [
+    "aiskillhub",
+    "mcp",
+    "gpt-image-2-image"
+  ],
+  "extensions": {
+    "com.aiskillhub": {
+      "pluginId": "gpt-image-2-image",
+      "packageVersion": "0.4.0",
+      "publishedAt": "2026-12-02T13:12:22.819Z",
+      "changelog": "新增插件包版本、检查更新与回滚；包版本 0.4.0。",
+      "checksum": {
+        "algorithm": "sha256",
+        "scope": "package-files",
+        "file": "CHECKSUMS.sha256",
+        "value": "ae5b33bc82bf56622b4b0c2c31a7c8a4859a3bfdb4894d678717a80deca10fe5"
+      },
+      "previousVersion": "0.3.0"
+    },
+    "com.openai": {
+      "interface": {
+        "displayName": "GPT Image 2 文生图",
+        "shortDescription": "使用 GPT Image 2 模型，根据提示词生成图片。",
+        "longDescription": "使用 GPT Image 2 模型，根据提示词生成图片。",
+        "developerName": "AISkillhub",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://skillbuddy.zhaopintong.com",
+        "defaultPrompt": [
+          "用 GPT Image 2 文生图 完成一次任务"
+        ]
+      }
+    }
+  }
+}

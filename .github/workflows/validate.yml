@@ -1,0 +1,24 @@
+name: validate-marketplace
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON
+        run: |
+          python3 -m json.tool .claude-plugin/marketplace.json >/dev/null
+          python3 -m json.tool .agents/plugins/marketplace.json >/dev/null
+          python3 -m json.tool plugins/gpt-image-2-image-openai/plugin.json >/dev/null
+          python3 -m json.tool plugins/gpt-image-2-image-openai/mcp.json >/dev/null
+          python3 -m json.tool plugins/gpt-image-2-image-claude-code/.claude-plugin/plugin.json >/dev/null
+          python3 -m json.tool plugins/gpt-image-2-image-claude-code/.mcp.json >/dev/null
+      - name: Verify payload checksums
+        run: |
+          cd plugins/gpt-image-2-image-openai && sha256sum -c CHECKSUMS.sha256
+          cd ../gpt-image-2-image-claude-code && sha256sum -c CHECKSUMS.sha256
