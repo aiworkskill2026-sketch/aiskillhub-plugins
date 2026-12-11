@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0
+
+- Add `wechat-channels-video-search` 0.3.0: WeChat Channels video search
+  (keyword / duration / sort / publish time / cursor), ¥0.10/call.
+- Claude and OpenAI packages keep `CHECKSUMS.sha256`; Claude manifest stays on
+  the standard top-level field set.
+
 ## 0.4.1
 
 - Remove the top-level `metadata` object from the Claude Code manifest for compatibility with Claude Code 2.1.126 (`Unrecognized key: "metadata"`).

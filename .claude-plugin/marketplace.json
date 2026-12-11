@@ -12,7 +12,25 @@
       "source": "./plugins/gpt-image-2-image-claude-code",
       "description": "GPT Image 2 文生图（AISkillhub MCP）",
       "category": "Productivity",
-      "tags": ["image", "mcp", "aiskillhub"]
+      "tags": [
+        "image",
+        "mcp",
+        "aiskillhub"
+      ]
+    },
+    {
+      "name": "wechat-channels-video-search",
+      "source": "./plugins/wechat-channels-video-search-claude-code",
+      "description": "微信视频号视频搜索（AISkillhub MCP）",
+      "category": "Social Media",
+      "tags": [
+        "wechat",
+        "channels",
+        "video",
+        "search",
+        "mcp",
+        "aiskillhub"
+      ]
     }
   ]
 }

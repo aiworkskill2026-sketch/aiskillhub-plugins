@@ -1,0 +1,36 @@
+---
+name: wechat-channels-video-search
+description: 微信视频号视频搜索 — 按关键词搜索微信视频号视频，支持时长、排序与发布时间筛选。
+---
+
+# 微信视频号视频搜索
+
+使用 AISkillhub MCP server 中名为 `plugin_wechat-channels-video-search` 的工具完成这类任务。不同宿主可能给 MCP 工具加 `mcp__...` 前缀，以宿主实际发现的工具名为准。
+
+## 使用步骤
+
+1. 先向用户确认输入；缺字段时不要猜。
+2. 调用 MCP server 中的 `plugin_wechat-channels-video-search` 工具（宿主可能显示为带前缀的完整名称），参数按该工具的参数 Schema 传。
+3. 如果工具返回 `status: running`：
+   - **不要重新调用生成工具**，否则会创建新任务并重复扣费；
+   - 记录返回的 `run_id`，用 `plugin_get_run` 每隔 3-5 秒查询同一个 `run_id`；
+   - 最多等待约 3 分钟；成功后再处理 `output`。
+4. 成功时把 `output` 整理给用户；失败时说明错误，不要伪造结果。
+
+## 图片/文件产物
+
+当工具返回 `output.images`、`output.video_url` 或其他文件 URL 时：
+
+1. 先问用户保存目录；用户未指定时，默认保存到 `~/Downloads/aiskillhub/`（Windows 用 `%USERPROFILE%/Downloads/aiskillhub/`）。
+2. 用宿主可用的 shell/文件工具下载，例如：
+   `curl -L --fail --max-time 120 -o "<保存目录>/<安全文件名>.png" "<URL>"`
+3. 文件名用 URL 最后一段或时间戳，避免覆盖；多张图按顺序命名。
+4. 下载后检查文件存在且大小大于 0，回复**本地绝对路径 + 原 URL**；不要只给链接。
+5. 下载失败或没有写权限时，明确说明原因并回退给 URL，不要伪造本地文件。
+6. 不要删除用户文件，不要把文件写到项目源码目录之外，除非用户明确指定。
+
+## 边界
+
+- 不要在对话、文件或日志中写入 AISkillhub 凭证。
+- 不要展示上游供应商、路由、内部端点和成本。
+- 涉及付费调用时，先让用户确认再执行。

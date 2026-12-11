@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "wechat-channels-video-search",
+  "version": "0.3.0",
+  "description": "按关键词搜索微信视频号视频，支持时长、排序与发布时间筛选。",
+  "author": {
+    "name": "AISkillhub"
+  },
+  "homepage": "https://skillbuddy.zhaopintong.com",
+  "license": "proprietary",
+  "keywords": [
+    "aiskillhub",
+    "mcp",
+    "wechat-channels-video-search"
+  ],
+  "extensions": {
+    "com.aiskillhub": {
+      "pluginId": "wechat-channels-video-search",
+      "packageVersion": "0.3.0",
+      "publishedAt": "2026-12-11T15:11:27.222Z",
+      "changelog": "新增微信视频号视频搜索（关键词/时长/排序/发布时间）。",
+      "checksum": {
+        "algorithm": "sha256",
+        "scope": "package-files",
+        "file": "CHECKSUMS.sha256",
+        "value": "4bba7f9ad73c1e30b078f3499c8783d21ea0a5dbf0934fe2f6f631daba60dc16"
+      }
+    },
+    "com.openai": {
+      "interface": {
+        "displayName": "微信视频号视频搜索",
+        "shortDescription": "按关键词搜索微信视频号视频，支持时长、排序与发布时间筛选。",
+        "longDescription": "按关键词搜索微信视频号视频，支持时长、排序与发布时间筛选。",
+        "developerName": "AISkillhub",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://skillbuddy.zhaopintong.com",
+        "defaultPrompt": [
+          "用 微信视频号视频搜索 完成一次任务"
+        ]
+      }
+    }
+  }
+}

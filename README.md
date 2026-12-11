@@ -9,8 +9,9 @@ This repository is **not** the OpenAI Plugins Directory or Anthropic's official 
 | Plugin | Version | Targets | Capability |
 |---|---|---|---|
 | `gpt-image-2-image` | `0.4.1` | Claude Code / OpenAI Codex | GPT Image 2 文生图 |
+| `wechat-channels-video-search` | `0.3.0` | Claude Code / OpenAI Codex | 微信视频号视频搜索（关键词/时长/排序/发布时间） |
 
-The plugin is a thin MCP package. Actual execution stays on the AISkillhub gateway:
+Each plugin is a thin MCP package. Actual execution stays on the AISkillhub gateway:
 
 - MCP endpoint: `https://skillbuddy.zhaopintong.com/mcp`
 - Auth: OAuth 2.1 + PKCE (DCR), login with your AISkillhub portal account
@@ -21,6 +22,12 @@ The plugin is a thin MCP package. Actual execution stays on the AISkillhub gatew
 ```bash
 claude plugin marketplace add aiworkskill2026-sketch/aiskillhub-plugins
 claude plugin install gpt-image-2-image@aiskillhub
+```
+
+微信视频号：
+
+```bash
+claude plugin install wechat-channels-video-search@aiskillhub
 ```
 
 Verify:
@@ -46,6 +53,12 @@ codex plugin marketplace add aiworkskill2026-sketch/aiskillhub-plugins
 codex plugin add gpt-image-2-image@aiskillhub
 ```
 
+微信视频号：
+
+```bash
+codex plugin add wechat-channels-video-search@aiskillhub
+```
+
 Verify:
 
 ```bash
@@ -68,13 +81,16 @@ On first MCP connection the host opens an OAuth flow:
 2. Approve the `mcp:tools` scope.
 3. Return to Claude Code/Codex and use the `plugin_gpt-image-2-image` tool.
 
-A real GPT Image 2 call consumes paid upstream capacity (about ¥0.20 per image at the current production price). Do not retry on timeout; use `plugin_get_run` with the returned `run_id`.
+A real call consumes paid upstream capacity: GPT Image 2 is about ¥0.20/image; WeChat Channels video search is ¥0.10/call. Do not retry on timeout; for async image tasks use `plugin_get_run` with the returned `run_id`.
 
 ## Versioning and checksums
 
-- Plugin version: `0.4.1`
-- Claude Code archive sha256: `ad412300f978d501de0c0850354211ebb8456abd6b4abad43be2e324160a0785`
-- OpenAI archive sha256: `b82b45d754abc0d156e66d3bbbe7ebde30fe2c933f2cd16247db817536a5060d`
+- `gpt-image-2-image`: `0.4.1`
+  - Claude Code: `ad412300f978d501de0c0850354211ebb8456abd6b4abad43be2e324160a0785`
+  - OpenAI: `b82b45d754abc0d156e66d3bbbe7ebde30fe2c933f2cd16247db817536a5060d`
+- `wechat-channels-video-search`: `0.3.0`
+  - Claude Code: `e2f103f724bf64fdfdbe003c16a2ba80957f85d52b5c95246cb1377f58b05df4`
+  - OpenAI: `7f646413eeb968b47d7b5d9d031b72b8fc927590445802992129f458fbedb5df`
 - Each plugin directory contains `CHECKSUMS.sha256` for its payload files. The OpenAI manifest references it; the Claude Code manifest omits the vendor metadata block for compatibility with Claude Code 2.1.126.
 
 Verify locally:
@@ -105,7 +121,9 @@ sha256sum -c CHECKSUMS.sha256
 ├── .claude-plugin/marketplace.json
 ├── .agents/plugins/marketplace.json
 ├── plugins/gpt-image-2-image-claude-code/
-└── plugins/gpt-image-2-image-openai/
+├── plugins/gpt-image-2-image-openai/
+├── plugins/wechat-channels-video-search-claude-code/
+└── plugins/wechat-channels-video-search-openai/
 ```
 
 The two marketplace files intentionally point at separate plugin directories so each payload keeps its own valid `CHECKSUMS.sha256` and target-specific README.
