@@ -9,7 +9,7 @@ This repository is **not** the OpenAI Plugins Directory or Anthropic's official 
 | Plugin | Version | Targets | Capability |
 |---|---|---|---|
 | `gpt-image-2-image` | `0.4.1` | Claude Code / OpenAI Codex | GPT Image 2 文生图 |
-| `wechat-channels-video-search` | `0.3.0` | Claude Code / OpenAI Codex | 微信视频号视频搜索（关键词/时长/排序/发布时间） |
+| `wechat-channels-video-search` | `0.4.0` | Claude Code / OpenAI Codex | 微信视频号视频搜索（关键词/时长/排序/发布时间，最多 10 条） |
 
 Each plugin is a thin MCP package. Actual execution stays on the AISkillhub gateway:
 
@@ -81,16 +81,16 @@ On first MCP connection the host opens an OAuth flow:
 2. Approve the `mcp:tools` scope.
 3. Return to Claude Code/Codex and use the `plugin_gpt-image-2-image` tool.
 
-A real call consumes paid upstream capacity: GPT Image 2 is about ¥0.20/image; WeChat Channels video search is ¥0.10/call. Do not retry on timeout; for async image tasks use `plugin_get_run` with the returned `run_id`.
+A real call consumes paid upstream capacity: GPT Image 2 is about ¥0.20/image; WeChat Channels video search is ¥0.40/call (max 10 results). Do not retry on timeout; for async image tasks use `plugin_get_run` with the returned `run_id`.
 
 ## Versioning and checksums
 
 - `gpt-image-2-image`: `0.4.1`
   - Claude Code: `ad412300f978d501de0c0850354211ebb8456abd6b4abad43be2e324160a0785`
   - OpenAI: `b82b45d754abc0d156e66d3bbbe7ebde30fe2c933f2cd16247db817536a5060d`
-- `wechat-channels-video-search`: `0.3.0`
-  - Claude Code: `e2f103f724bf64fdfdbe003c16a2ba80957f85d52b5c95246cb1377f58b05df4`
-  - OpenAI: `7f646413eeb968b47d7b5d9d031b72b8fc927590445802992129f458fbedb5df`
+- `wechat-channels-video-search`: `0.4.0`
+  - Claude Code: `5922282196be1361d7e6fc6ee1094c661c34f6d7fb34e39bb7f6d4cf6626f14f`
+  - OpenAI: `8d71a7d0fc92da9fdcee841e1462fdc8f4f06cb5a849a4629094ee20852539ee`
 - Each plugin directory contains `CHECKSUMS.sha256` for its payload files. The OpenAI manifest references it; the Claude Code manifest omits the vendor metadata block for compatibility with Claude Code 2.1.126.
 
 Verify locally:

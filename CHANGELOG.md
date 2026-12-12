@@ -1,18 +1,11 @@
 # Changelog
 
-## 0.3.0
-
-- Add `wechat-channels-video-search` 0.3.0: WeChat Channels video search
-  (keyword / duration / sort / publish time / cursor), ¥0.10/call.
-- Claude and OpenAI packages keep `CHECKSUMS.sha256`; Claude manifest stays on
-  the standard top-level field set.
-
-## 0.4.1
+## gpt-image-2-image 0.4.1
 
 - Remove the top-level `metadata` object from the Claude Code manifest for compatibility with Claude Code 2.1.126 (`Unrecognized key: "metadata"`).
 - OpenAI manifest keeps `extensions.com.aiskillhub`; both payloads keep `CHECKSUMS.sha256`.
 
-## 0.4.0
+## gpt-image-2-image 0.4.0
 
 - Add the public GitHub marketplace layout for Claude Code and OpenAI/Codex.
 - Publish `gpt-image-2-image` 0.4.0 with:
@@ -21,3 +14,17 @@
   - asynchronous task polling guidance
   - local image download guidance
   - `CHECKSUMS.sha256`
+
+## wechat-channels-video-search 0.4.0
+
+- Add TikHub primary + Apify Zen `videoSearch` backup route.
+- Cap results at 10 (`maxItems=10`, `limit=10`).
+- Price ¥0.40/call.
+- Refresh Claude/OpenAI packages and CHECKSUMS.
+
+## wechat-channels-video-search 0.3.0
+
+- Add `wechat-channels-video-search` 0.3.0: WeChat Channels video search
+  (keyword / duration / sort / publish time), ¥0.10/call.
+- Claude and OpenAI packages keep `CHECKSUMS.sha256`; Claude manifest stays on
+  the standard top-level field set.
