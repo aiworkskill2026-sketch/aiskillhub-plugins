@@ -5,12 +5,20 @@ description: 微信视频号视频搜索 — 按关键词搜索微信视频号�
 
 # 微信视频号视频搜索
 
-使用 AISkillhub MCP server 中名为 `plugin_wechat-channels-video-search` 的工具完成这类任务。不同宿主可能给 MCP 工具加 `mcp__...` 前缀，以宿主实际发现的工具名为准。
+AISkillhub MCP server 暴露本插件的 operations。不同宿主可能给 MCP 工具加 `mcp__...` 前缀，以宿主实际发现的工具名为准。
+
+## 可用操作
+
+按用户任务选择对应工具；不要用搜索工具代替其它操作。
+
+- **搜索视频** (`search-videos`)：`plugin_wechat-channels-video-search`；参数：keyword（必填）、duration（可选）、sort（可选）、publish_time（可选）
+- **账号主页** (`user-profile`)：`plugin_wechat-channels-video-search-user-profile`；参数：username（必填）
+- **账号作品** (`user-videos`)：`plugin_wechat-channels-video-search-user-videos`；参数：username（必填）
 
 ## 使用步骤
 
 1. 先向用户确认输入；缺字段时不要猜。
-2. 调用 MCP server 中的 `plugin_wechat-channels-video-search` 工具（宿主可能显示为带前缀的完整名称），参数按该工具的参数 Schema 传。
+2. 选择上方对应的 operation 工具（没有 operations 时使用 `plugin_wechat-channels-video-search`），参数按该工具的参数 Schema 传。
 3. 如果工具返回 `status: running`：
    - **不要重新调用生成工具**，否则会创建新任务并重复扣费；
    - 记录返回的 `run_id`，用 `plugin_get_run` 每隔 3-5 秒查询同一个 `run_id`；

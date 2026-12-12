@@ -1,5 +1,13 @@
 # Changelog
 
+## wechat-channels-video-search 0.5.0
+
+- Package SKILL/README now list three operations:
+  - search-videos
+  - user-profile
+  - user-videos
+- Refresh both packages and CHECKSUMS.
+
 ## gpt-image-2-image 0.4.1
 
 - Remove the top-level `metadata` object from the Claude Code manifest for compatibility with Claude Code 2.1.126 (`Unrecognized key: "metadata"`).

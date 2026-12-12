@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "wechat-channels-video-search",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "按关键词搜索微信视频号视频，支持时长、排序与发布时间筛选。",
   "author": {
     "name": "AISkillhub"
@@ -16,16 +16,16 @@
   "extensions": {
     "com.aiskillhub": {
       "pluginId": "wechat-channels-video-search",
-      "packageVersion": "0.4.0",
-      "publishedAt": "2026-12-12T08:43:15.837Z",
-      "changelog": "搜索能力增加 Apify 备源；最多 10 条结果；售价调整为 ¥0.40/次。",
+      "packageVersion": "0.5.0",
+      "publishedAt": "2026-12-12T10:32:37.811Z",
+      "changelog": "插件包文档列出搜索、账号主页、账号作品 3 个 operation。",
       "checksum": {
         "algorithm": "sha256",
         "scope": "package-files",
         "file": "CHECKSUMS.sha256",
-        "value": "0cac3d8dec3db37d4c8f6b6e5b5efbbc6e73883af46907642cf32db308625738"
+        "value": "27f68008ed2cdcc2bed6009b087bcd5ac473d001300a2342245114aefaa101b1"
       },
-      "previousVersion": "0.3.0"
+      "previousVersion": "0.4.0"
     },
     "com.openai": {
       "interface": {
