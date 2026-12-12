@@ -1,5 +1,11 @@
 # Changelog
 
+## wechat-channels-video-search 0.6.0
+
+- Add video-detail, video-comments, video-share-url operations.
+- Package SKILL/README now list six operations.
+- Refresh both packages and CHECKSUMS.
+
 ## wechat-channels-video-search 0.5.0
 
 - Package SKILL/README now list three operations:
