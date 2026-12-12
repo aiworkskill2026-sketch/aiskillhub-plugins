@@ -1,5 +1,12 @@
 # Changelog
 
+## wechat-channels-video-search 0.7.0
+
+- Complete Batch A: channel-id-to-username, channel-info,
+  collection-videos, search-channel-videos.
+- Package SKILL/README now list ten operations.
+- Refresh both packages and CHECKSUMS.
+
 ## wechat-channels-video-search 0.6.0
 
 - Add video-detail, video-comments, video-share-url operations.

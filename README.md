@@ -9,7 +9,7 @@ This repository is **not** the OpenAI Plugins Directory or Anthropic's official 
 | Plugin | Version | Targets | Capability |
 |---|---|---|---|
 | `gpt-image-2-image` | `0.4.1` | Claude Code / OpenAI Codex | GPT Image 2 文生图 |
-| `wechat-channels-video-search` | `0.6.0` | Claude Code / OpenAI Codex | 微信视频号视频搜索（关键词/时长/排序/发布时间，最多 10 条） |
+| `wechat-channels-video-search` | `0.7.0` | Claude Code / OpenAI Codex | 微信视频号视频搜索（关键词/时长/排序/发布时间，最多 10 条） |
 
 Each plugin is a thin MCP package. Actual execution stays on the AISkillhub gateway:
 
@@ -88,9 +88,9 @@ A real call consumes paid upstream capacity: GPT Image 2 is about ¥0.20/image; 
 - `gpt-image-2-image`: `0.4.1`
   - Claude Code: `ad412300f978d501de0c0850354211ebb8456abd6b4abad43be2e324160a0785`
   - OpenAI: `b82b45d754abc0d156e66d3bbbe7ebde30fe2c933f2cd16247db817536a5060d`
-- `wechat-channels-video-search`: `0.6.0`
-  - Claude Code: `8619a6f984ec88bcd4015ea5f79c21400c43139cabb5ca0062d7e118ec9b2137`
-  - OpenAI: `3637c2cfd870e107e8af8fa96b9d11523827e100bce0331a20918f55c5408082`
+- `wechat-channels-video-search`: `0.7.0`
+  - Claude Code: `3011b0fb980eb3b7bd10a8b910b2cec3220352aecff32117dc893abb2db4e2b1`
+  - OpenAI: `e65d34d0b75c4d4b8338fdbf559ea3ab6c2c2358843559981bcc81dc44d53d83`
 - Each plugin directory contains `CHECKSUMS.sha256` for its payload files. The OpenAI manifest references it; the Claude Code manifest omits the vendor metadata block for compatibility with Claude Code 2.1.126.
 
 Verify locally:
