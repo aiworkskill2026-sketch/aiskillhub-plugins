@@ -21,6 +21,7 @@ AISkillhub MCP server 暴露本插件的 operations。不同宿主可能给 MCP 
 - **账号信息** (`channel-info`)：`plugin_wechat-channels-video-search-channel-info`；参数：username（必填）
 - **合集内视频** (`collection-videos`)：`plugin_wechat-channels-video-search-collection-videos`；参数：topic_id（必填）
 - **号内搜索** (`search-channel-videos`)：`plugin_wechat-channels-video-search-search-channel-videos`；参数：username（必填）、keyword（必填）
+- **账号合集列表** (`user-collections`)：`plugin_wechat-channels-video-search-user-collections`；参数：username（必填）
 
 ## 使用步骤
 

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "wechat-channels-video-search",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "按关键词搜索微信视频号视频，支持时长、排序与发布时间筛选。",
   "author": {
     "name": "AISkillhub"
@@ -16,16 +16,16 @@
   "extensions": {
     "com.aiskillhub": {
       "pluginId": "wechat-channels-video-search",
-      "packageVersion": "0.7.0",
-      "publishedAt": "2026-12-12T10:42:38.253Z",
-      "changelog": "Batch A 完成：新增 ID 解析、账号信息、合集视频、号内搜索，插件包列出 10 个 operation。",
+      "packageVersion": "0.8.0",
+      "publishedAt": "2026-12-12T10:48:23.041Z",
+      "changelog": "新增账号合集列表 operation，插件包列出 11 个 operation。",
       "checksum": {
         "algorithm": "sha256",
         "scope": "package-files",
         "file": "CHECKSUMS.sha256",
-        "value": "3ae1268ae03830c8508017c83c5e5cb0b9f7b86fd0a450dafb545b401d0cf7bb"
+        "value": "510860586518d80de2960a478b3c4f1b5e6b4c493b18bded35014408cf6b148f"
       },
-      "previousVersion": "0.6.0"
+      "previousVersion": "0.7.0"
     },
     "com.openai": {
       "interface": {

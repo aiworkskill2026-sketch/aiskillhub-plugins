@@ -1,6 +1,6 @@
 {
   "name": "wechat-channels-video-search",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "按关键词搜索微信视频号视频，支持时长、排序与发布时间筛选。",
   "author": {
     "name": "AISkillhub"

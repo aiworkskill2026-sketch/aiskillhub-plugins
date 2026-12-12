@@ -1,5 +1,11 @@
 # Changelog
 
+## wechat-channels-video-search 0.8.0
+
+- Add user-collections operation (TikHub + Apify profile-derived backup).
+- Package SKILL/README now list eleven operations.
+- Refresh both packages and CHECKSUMS.
+
 ## wechat-channels-video-search 0.7.0
 
 - Complete Batch A: channel-id-to-username, channel-info,
