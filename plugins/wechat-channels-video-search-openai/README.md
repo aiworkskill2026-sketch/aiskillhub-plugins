@@ -2,7 +2,7 @@
 
 本插件由 AISkillhub 生成，MCP endpoint：`https://skillbuddy.zhaopintong.com/mcp`。
 
-- 插件版本：`0.8.0`
+- 插件版本：`0.9.0`
 - 更新记录：见 `CHANGELOG.md`
 - 文件校验：见 `CHECKSUMS.sha256`
 
@@ -25,6 +25,7 @@
 - 合集内视频：`plugin_wechat-channels-video-search-collection-videos`（topic_id（必填））
 - 号内搜索：`plugin_wechat-channels-video-search-search-channel-videos`（username（必填）、keyword（必填））
 - 账号合集列表：`plugin_wechat-channels-video-search-user-collections`（username（必填））
+- 直播回放列表：`plugin_wechat-channels-video-search-live-history`（username（必填））
 
 - 异步任务查询：`plugin_get_run`
 

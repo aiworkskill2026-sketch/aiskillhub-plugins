@@ -1,5 +1,11 @@
 # Changelog
 
+## wechat-channels-video-search 0.9.0
+
+- Add live-history operation (TikHub + Apify clover channelLives backup).
+- Package SKILL/README now list twelve operations.
+- Refresh both packages and CHECKSUMS.
+
 ## wechat-channels-video-search 0.8.0
 
 - Add user-collections operation (TikHub + Apify profile-derived backup).

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.0 — 2026-12-12
+
+新增直播回放列表 operation（Apify clover 备源），插件包列出 12 个 operation。
+
 ## 0.8.0 — 2026-12-12
 
 新增账号合集列表 operation，插件包列出 11 个 operation。
