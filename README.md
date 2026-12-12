@@ -9,7 +9,7 @@ This repository is **not** the OpenAI Plugins Directory or Anthropic's official 
 | Plugin | Version | Targets | Capability |
 |---|---|---|---|
 | `gpt-image-2-image` | `0.4.1` | Claude Code / OpenAI Codex | GPT Image 2 文生图 |
-| `wechat-channels-video-search` | `0.9.0` | Claude Code / OpenAI Codex | 微信视频号视频搜索（关键词/时长/排序/发布时间，最多 10 条） |
+| `wechat-channels-video-search` | `0.9.0` | Claude Code / OpenAI Codex | 微信视频号 12 个 operation：搜索、账号、作品、评论、合集、直播回放等 |
 
 Each plugin is a thin MCP package. Actual execution stays on the AISkillhub gateway:
 
@@ -99,6 +99,18 @@ Verify locally:
 cd plugins/gpt-image-2-image-claude-code
 sha256sum -c CHECKSUMS.sha256
 ```
+
+## 微信视频号覆盖（0.9.0）
+
+已覆盖 12 个 operation：
+
+- 视频搜索、账号主页、账号作品
+- 作品详情、作品评论、分享链接
+- 视频号 ID 解析、账号信息
+- 合集内视频、号内搜索、账号合集列表
+- 直播回放列表
+
+**明确不覆盖**：直播间详情。当前没有同契约备源，不提供单源假稳定能力。
 
 ## Publishing a new plugin version
 
